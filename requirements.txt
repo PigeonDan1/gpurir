@@ -1,0 +1,5 @@
+numpy>=1.19.0
+scipy>=1.7.0
+soundfile>=0.12.0
+tqdm>=4.60.0
+gpuRIR @ https://github.com/DavidDiazGuerra/gpuRIR/zipball/master
